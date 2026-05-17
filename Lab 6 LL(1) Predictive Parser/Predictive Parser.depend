@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1712340961 source:e:\compiler design programs\lab 6 ll(1) predictive parser\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

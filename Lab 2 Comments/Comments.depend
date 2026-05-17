@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1712262499 source:e:\compiler design programs\lab 2 comments\main.c
+	<stdbool.h>
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+

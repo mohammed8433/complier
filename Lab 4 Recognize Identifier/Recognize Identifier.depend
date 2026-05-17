@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1712264565 source:c:\users\mohamed elenany\desktop\compiler design programs\lab 4 recognize identifier\recognize identifier\main.c
+	<stdbool.h>
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+
